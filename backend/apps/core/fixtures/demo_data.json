@@ -1,0 +1,1000 @@
+{
+ "companies": [
+  {
+   "id": "comp-noroit",
+   "name": "Studio Noroît",
+   "sector": "Design & Numérique",
+   "address": "18 rue des Archives, 75004 Paris",
+   "city": "Paris",
+   "website": "https://studionoroit.fr",
+   "phone": "01 44 55 12 34",
+   "email": "contact@studionoroit.fr",
+   "description": "Studio indépendant de design produit et d’expérience utilisateur concevant des services numériques durables et accessibles.",
+   "verified": true,
+   "proofDocumentName": "kbis-studio-noroit.pdf"
+  },
+  {
+   "id": "comp-metrique",
+   "name": "Métrique",
+   "sector": "Data & Analytics",
+   "address": "42 cours Charlemagne, 69002 Lyon",
+   "city": "Lyon",
+   "website": "https://metrique.io",
+   "phone": "04 72 18 90 10",
+   "email": "rh@metrique.io",
+   "description": "Cabinet spécialisé dans la valorisation de la donnée et le pilotage analytique pour les entreprises innovantes.",
+   "verified": true,
+   "proofDocumentName": "extrait-kbis-metrique.pdf"
+  },
+  {
+   "id": "comp-pixel",
+   "name": "Atelier Pixel",
+   "sector": "Tech & Développement Web",
+   "address": "9 quai de Versailles, 44000 Nantes",
+   "city": "Nantes",
+   "website": "https://atelier-pixel.fr",
+   "phone": "02 40 31 44 80",
+   "email": "recrutement@atelier-pixel.fr",
+   "description": "Agence d’ingénierie web et mobile accompagnant startups et grands comptes sur React, TypeScript et architectures cloud.",
+   "verified": true,
+   "proofDocumentName": "justificatif-atelier-pixel.pdf"
+  },
+  {
+   "id": "comp-elan",
+   "name": "Élan Studio",
+   "sector": "Marketing & Communication",
+   "address": "27 cours de l’Intendance, 33000 Bordeaux",
+   "city": "Bordeaux",
+   "website": "https://elan-studio.fr",
+   "phone": "05 56 22 19 45",
+   "email": "bonjour@elan-studio.fr",
+   "description": "Agence créative bordelaise dédiée aux stratégies de marque, contenus digitaux et acquisition responsable.",
+   "verified": true,
+   "proofDocumentName": "kbis-elan-studio.pdf"
+  },
+  {
+   "id": "comp-sillage",
+   "name": "Maison Sillage",
+   "sector": "Ressources Humaines & Conseil",
+   "address": "14 rue Nationale, 59000 Lille",
+   "city": "Lille",
+   "website": "https://maisonsillage.fr",
+   "phone": "03 20 11 78 62",
+   "email": "talents@maisonsillage.fr",
+   "description": "Cabinet de conseil RH accompagnant le recrutement de jeunes diplômés et la transformation des organisations.",
+   "verified": true,
+   "proofDocumentName": "kbis-maison-sillage.pdf"
+  },
+  {
+   "id": "comp-agora",
+   "name": "Collectif Agora",
+   "sector": "Gestion de projet & Conseil",
+   "address": "5 place du Capitole, 31000 Toulouse",
+   "city": "Toulouse",
+   "website": "https://collectif-agora.fr",
+   "phone": "05 61 48 70 21",
+   "email": "equipe@collectif-agora.fr",
+   "description": "Collectif multidisciplinaire pilotant des projets numériques à impact positif en France.",
+   "verified": true,
+   "proofDocumentName": "kbis-collectif-agora.pdf"
+  },
+  {
+   "id": "comp-vecteur",
+   "name": "Vecteur RH",
+   "sector": "Marketing & Recrutement",
+   "address": "71 avenue Jean Jaurès, 69007 Lyon",
+   "city": "Lyon",
+   "website": "https://vecteur-rh.fr",
+   "phone": "04 78 90 12 11",
+   "email": "rh@vecteur-rh.fr",
+   "description": "Plateforme de marque employeur et marketing digital dédiée aux PME en croissance.",
+   "verified": false,
+   "proofDocumentName": "justificatif-vecteur-rh.pdf"
+  }
+ ],
+ "users": [
+  {
+   "id": "usr-student-1",
+   "fullName": "Inès Simon",
+   "email": "ines.simon@example.com",
+   "password": "Password123!",
+   "role": "student",
+   "status": "active",
+   "createdAt": "2026-11-29",
+   "avatarInitials": "IS",
+   "studentProfile": {
+    "phone": "06 12 34 56 78",
+    "address": "12 rue des Lilas, 69003 Lyon",
+    "university": "Université Lumière Lyon 2",
+    "specialty": "Master Design d'interaction",
+    "studyLevel": "Master 2",
+    "defaultCvName": "CV_Ines_Simon.pdf"
+   }
+  },
+  {
+   "id": "usr-student-2",
+   "fullName": "Yanis Belaid",
+   "email": "yanis.belaid@example.com",
+   "password": "Password123!",
+   "role": "student",
+   "status": "active",
+   "createdAt": "2026-11-20",
+   "avatarInitials": "YB",
+   "studentProfile": {
+    "phone": "06 45 78 91 20",
+    "address": "45 avenue Félix Faure, 69003 Lyon",
+    "university": "Université Claude Bernard Lyon 1",
+    "specialty": "Licence Informatique",
+    "studyLevel": "Licence 3",
+    "defaultCvName": "CV_Yanis_Belaid.pdf"
+   }
+  },
+  {
+   "id": "usr-student-3",
+   "fullName": "Camille Roux",
+   "email": "camille.roux@example.com",
+   "password": "Password123!",
+   "role": "student",
+   "status": "active",
+   "createdAt": "2026-11-18",
+   "avatarInitials": "CR",
+   "studentProfile": {
+    "phone": "06 77 12 34 90",
+    "address": "8 rue Saint-Jean, 69005 Lyon",
+    "university": "École de Design de Lyon",
+    "specialty": "Master Communication visuelle",
+    "studyLevel": "Master 1",
+    "defaultCvName": "CV_Camille_Roux.pdf"
+   }
+  },
+  {
+   "id": "usr-student-4",
+   "fullName": "Lou Martin",
+   "email": "lou.martin@example.com",
+   "password": "Password123!",
+   "role": "student",
+   "status": "active",
+   "createdAt": "2026-11-15",
+   "avatarInitials": "LM",
+   "studentProfile": {
+    "phone": "06 99 10 22 33",
+    "address": "3 place Bellecour, 69002 Lyon",
+    "university": "IUT Lyon 1",
+    "specialty": "BUT Métiers du Multimédia",
+    "studyLevel": "Bac+3",
+    "defaultCvName": "CV_Lou_Martin.pdf"
+   }
+  },
+  {
+   "id": "usr-student-5",
+   "fullName": "Rayan Benali",
+   "email": "rayan.benali@example.com",
+   "password": "Password123!",
+   "role": "student",
+   "status": "pending",
+   "createdAt": "2026-12-01",
+   "avatarInitials": "RB",
+   "studentProfile": {
+    "phone": "06 52 84 19 03",
+    "address": "19 rue Victor Hugo, 75016 Paris",
+    "university": "Université Paris Cité",
+    "specialty": "Master Data Science",
+    "studyLevel": "Master 1"
+   }
+  },
+  {
+   "id": "usr-hr-1",
+   "fullName": "Maëlle Durand",
+   "email": "maelle.durand@example.com",
+   "password": "Password123!",
+   "role": "hr",
+   "status": "active",
+   "createdAt": "2026-11-13",
+   "avatarInitials": "MD",
+   "companyId": "comp-noroit"
+  },
+  {
+   "id": "usr-hr-2",
+   "fullName": "Thomas Lefèvre",
+   "email": "thomas.lefevre@metrique.io",
+   "password": "Password123!",
+   "role": "hr",
+   "status": "active",
+   "createdAt": "2026-11-10",
+   "avatarInitials": "TL",
+   "companyId": "comp-metrique"
+  },
+  {
+   "id": "usr-hr-3",
+   "fullName": "Clara Moreau",
+   "email": "clara.moreau@atelier-pixel.fr",
+   "password": "Password123!",
+   "role": "hr",
+   "status": "active",
+   "createdAt": "2026-11-08",
+   "avatarInitials": "CM",
+   "companyId": "comp-pixel"
+  },
+  {
+   "id": "usr-hr-4",
+   "fullName": "Alex Morgan",
+   "email": "alex.morgan@example.com",
+   "password": "Password123!",
+   "role": "hr",
+   "status": "suspended",
+   "createdAt": "2026-10-24",
+   "avatarInitials": "AM",
+   "companyId": "comp-vecteur"
+  },
+  {
+   "id": "usr-hr-5",
+   "fullName": "Sophie Garnier",
+   "email": "sophie.garnier@vecteur-rh.fr",
+   "password": "Password123!",
+   "role": "hr",
+   "status": "pending",
+   "createdAt": "2026-12-02",
+   "avatarInitials": "SG",
+   "companyId": "comp-vecteur"
+  },
+  {
+   "id": "usr-admin-1",
+   "fullName": "Administrateur Stage-Connect",
+   "email": "admin@stage-connect.fr",
+   "password": "AdminPassword123!",
+   "role": "admin",
+   "status": "active",
+   "createdAt": "2026-10-01",
+   "avatarInitials": "AD"
+  }
+ ],
+ "offers": [
+  {
+   "id": "off-1",
+   "title": "Stage UX/UI Designer",
+   "companyId": "comp-noroit",
+   "companyName": "Studio Noroît",
+   "companyVerified": true,
+   "domain": "Design",
+   "workMode": "Hybride",
+   "city": "Paris",
+   "duration": "6 mois",
+   "startDate": "Février 2027",
+   "compensation": "950 € / mois",
+   "about": "Tu rejoindras une équipe produit qui conçoit des services numériques pour rendre la mobilité quotidienne plus simple et inclusive.",
+   "missions": [
+    "Mener des entretiens et synthétiser les besoins utilisateurs.",
+    "Créer des parcours, maquettes et prototypes interactifs dans Figma.",
+    "Tester les propositions auprès des utilisateurs et documenter les décisions."
+   ],
+   "profileRequired": "Études en design ou ergonomie, curiosité pour la recherche utilisateur et premières réalisations à présenter.",
+   "skills": [
+    "Figma et prototypage",
+    "Bases de la recherche utilisateur",
+    "Synthèse visuelle",
+    "Présentation des choix de design"
+   ],
+   "status": "approved",
+   "createdAt": "2026-11-25",
+   "updatedAt": "2026-11-25",
+   "publishedAt": "2026-11-26",
+   "createdByHrId": "usr-hr-1"
+  },
+  {
+   "id": "off-2",
+   "title": "Stage Data Analyst",
+   "companyId": "comp-metrique",
+   "companyName": "Métrique",
+   "companyVerified": true,
+   "domain": "Data",
+   "workMode": "Sur site",
+   "city": "Lyon",
+   "duration": "4 mois",
+   "startDate": "Janvier 2027",
+   "compensation": "900 € / mois",
+   "about": "Intégré au pôle analytique, tu accompagneras nos consultants sur la structuration des jeux de données et la création de tableaux de bord décisionnels.",
+   "missions": [
+    "Nettoyer et explorer des bases de données SQL et Python.",
+    "Construire des indicateurs clés de performance pour nos clients.",
+    "Concevoir des restitutions claires sous Power BI ou Looker Studio."
+   ],
+   "profileRequired": "Formation Bac+4/5 en statistiques, data science ou école d’ingénieur avec une bonne maîtrise de SQL.",
+   "skills": [
+    "SQL",
+    "Python (Pandas)",
+    "Data Visualisation",
+    "Esprit analytique"
+   ],
+   "status": "approved",
+   "createdAt": "2026-11-22",
+   "updatedAt": "2026-11-22",
+   "publishedAt": "2026-11-23",
+   "createdByHrId": "usr-hr-2"
+  },
+  {
+   "id": "off-3",
+   "title": "Stage Développement Web",
+   "companyId": "comp-pixel",
+   "companyName": "Atelier Pixel",
+   "companyVerified": true,
+   "domain": "Tech",
+   "workMode": "Hybride",
+   "city": "Nantes",
+   "duration": "6 mois",
+   "startDate": "Février 2027",
+   "compensation": "1 050 € / mois",
+   "about": "Participe au développement d’applications web modernes en React et TypeScript au sein d’une équipe agile à taille humaine.",
+   "missions": [
+    "Développer des interfaces accessibles et réactives avec React et TypeScript.",
+    "Connecter les écrans aux API REST et écrire des tests unitaires.",
+    "Participer aux revues de code et aux rituels de sprint."
+   ],
+   "profileRequired": "Étudiant en Licence ou Master informatique / école du numérique, à l’aise avec JavaScript moderne et Git.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Git & API REST"
+   ],
+   "status": "approved",
+   "createdAt": "2026-11-20",
+   "updatedAt": "2026-11-20",
+   "publishedAt": "2026-11-21",
+   "createdByHrId": "usr-hr-3"
+  },
+  {
+   "id": "off-4",
+   "title": "Stage Communication digitale",
+   "companyId": "comp-elan",
+   "companyName": "Élan Studio",
+   "companyVerified": true,
+   "domain": "Marketing",
+   "workMode": "Sur site",
+   "city": "Bordeaux",
+   "duration": "4 mois",
+   "startDate": "Janvier 2027",
+   "compensation": "800 € / mois",
+   "about": "Accompagne l’équipe éditoriale sur le déploiement des campagnes social media et la création de contenus engageants.",
+   "missions": [
+    "Planifier et rédiger le calendrier éditorial multi-canaux.",
+    "Créer des visuels et courtes vidéos adaptées aux réseaux sociaux.",
+    "Analyser l’engagement mensuel et proposer des optimisations."
+   ],
+   "profileRequired": "Étudiant en communication, marketing digital ou école de commerce avec une belle plume rédactionnelle.",
+   "skills": [
+    "Rédaction web",
+    "Canva / Suite Adobe",
+    "Réseaux sociaux",
+    "Analyse KPI"
+   ],
+   "status": "approved",
+   "createdAt": "2026-11-16",
+   "updatedAt": "2026-11-16",
+   "publishedAt": "2026-11-17",
+   "createdByHrId": "usr-hr-2"
+  },
+  {
+   "id": "off-5",
+   "title": "Stage Chargé de recrutement",
+   "companyId": "comp-sillage",
+   "companyName": "Maison Sillage",
+   "companyVerified": true,
+   "domain": "RH",
+   "workMode": "Hybride",
+   "city": "Lille",
+   "duration": "6 mois",
+   "startDate": "Février 2027",
+   "compensation": "850 € / mois",
+   "about": "Découvre les métiers du conseil en recrutement en participant au sourcing, à la pré-qualification et au suivi des candidats.",
+   "missions": [
+    "Rédiger et diffuser des annonces attractives sur les jobboards.",
+    "Réaliser les premiers entretiens téléphoniques de qualification.",
+    "Participer aux points d’avancement avec les managers recruteurs."
+   ],
+   "profileRequired": "Étudiant en Ressources Humaines (Bac+4/5), doté d’un excellent sens relationnel et d’une grande écoute.",
+   "skills": [
+    "Sourcing LinkedIn",
+    "Entretien candidat",
+    "Rédaction RH",
+    "Organisation"
+   ],
+   "status": "approved",
+   "createdAt": "2026-11-14",
+   "updatedAt": "2026-11-14",
+   "publishedAt": "2026-11-15",
+   "createdByHrId": "usr-hr-2"
+  },
+  {
+   "id": "off-6",
+   "title": "Stage Chef de projet junior",
+   "companyId": "comp-agora",
+   "companyName": "Collectif Agora",
+   "companyVerified": true,
+   "domain": "Gestion de projet",
+   "workMode": "Sur site",
+   "city": "Toulouse",
+   "duration": "5 mois",
+   "startDate": "Mars 2027",
+   "compensation": "900 € / mois",
+   "about": "Appuie les chefs de projet dans la coordination de projets digitaux de A à Z, du cadrage client à la recette finale.",
+   "missions": [
+    "Suivre les plannings et animer les points hebdomadaires.",
+    "Rédiger les comptes rendus et cahiers de recette fonctionnelle.",
+    "Assurer la liaison entre les équipes design, tech et les clients."
+   ],
+   "profileRequired": "Formation en gestion de projet, management ou ingénierie numérique, rigoureux et proactif.",
+   "skills": [
+    "Méthode Agile",
+    "Notion / Jira",
+    "Relation client",
+    "Rédaction de specs"
+   ],
+   "status": "approved",
+   "createdAt": "2026-11-09",
+   "updatedAt": "2026-11-09",
+   "publishedAt": "2026-11-10",
+   "createdByHrId": "usr-hr-3"
+  },
+  {
+   "id": "off-7",
+   "title": "Stage Motion Design",
+   "companyId": "comp-noroit",
+   "companyName": "Studio Noroît",
+   "companyVerified": true,
+   "domain": "Design",
+   "workMode": "Sur site",
+   "city": "Lyon",
+   "duration": "4 mois",
+   "startDate": "Mars 2027",
+   "compensation": "850 € / mois",
+   "about": "Crée des animations d’interface et vidéos explicatives pour sublimer les produits numériques conçus par Studio Noroît.",
+   "missions": [
+    "Concevoir des micro-interactions et animations Lottie pour le web.",
+    "Réaliser des vidéos de lancement produit sous After Effects.",
+    "Collaborer avec les UI Designers sur l’identité animée."
+   ],
+   "profileRequired": "Étudiant en design graphique ou motion design maîtrisant After Effects et Figma.",
+   "skills": [
+    "After Effects",
+    "Figma",
+    "Lottie",
+    "Storyboarding"
+   ],
+   "status": "approved",
+   "createdAt": "2026-11-12",
+   "updatedAt": "2026-11-12",
+   "publishedAt": "2026-11-12",
+   "createdByHrId": "usr-hr-1"
+  },
+  {
+   "id": "off-8",
+   "title": "Stage Product Designer",
+   "companyId": "comp-noroit",
+   "companyName": "Studio Noroît",
+   "companyVerified": true,
+   "domain": "Design",
+   "workMode": "Hybride",
+   "city": "Paris",
+   "duration": "6 mois",
+   "startDate": "Février 2027",
+   "compensation": "1 000 € / mois",
+   "about": "Tu rejoindras l’équipe produit pour concevoir des parcours mobiles, des ateliers utilisateurs, des maquettes Figma et documenter les décisions de design.",
+   "missions": [
+    "Concevoir des interfaces mobiles et web centrées utilisateur.",
+    "Enrichir le Design System et maintenir les composants Figma.",
+    "Conduire des tests utilisateurs et itérer avec les développeurs."
+   ],
+   "profileRequired": "Master en Product Design / UX avec portfolio démontrant une démarche produit complète.",
+   "skills": [
+    "Figma",
+    "Design System",
+    "Tests utilisateurs",
+    "Prototypage"
+   ],
+   "status": "pending",
+   "createdAt": "2026-12-03",
+   "updatedAt": "2026-12-03",
+   "createdByHrId": "usr-hr-1"
+  },
+  {
+   "id": "off-9",
+   "title": "Stage Data Visualisation",
+   "companyId": "comp-metrique",
+   "companyName": "Métrique",
+   "companyVerified": true,
+   "domain": "Data",
+   "workMode": "Hybride",
+   "city": "Lyon",
+   "duration": "5 mois",
+   "startDate": "Février 2027",
+   "compensation": "950 € / mois",
+   "about": "Transforme des données complexes en récits visuels interactifs pour nos clients du secteur industriel et public.",
+   "missions": [
+    "Concevoir des dashboards interactifs sous D3.js ou Power BI.",
+    "Travailler avec les designers pour soigner la lisibilité des graphiques.",
+    "Automatiser les pipelines de mise à jour des indicateurs."
+   ],
+   "profileRequired": "Étudiant en Data, Informatique ou Design d’information avec goût pour la dataviz.",
+   "skills": [
+    "Power BI",
+    "D3.js",
+    "SQL",
+    "Design d’information"
+   ],
+   "status": "pending",
+   "createdAt": "2026-12-02",
+   "updatedAt": "2026-12-02",
+   "createdByHrId": "usr-hr-2"
+  },
+  {
+   "id": "off-10",
+   "title": "Stage Développement mobile",
+   "companyId": "comp-pixel",
+   "companyName": "Atelier Pixel",
+   "companyVerified": true,
+   "domain": "Tech",
+   "workMode": "Sur site",
+   "city": "Nantes",
+   "duration": "6 mois",
+   "startDate": "Mars 2027",
+   "compensation": "1 000 € / mois",
+   "about": "Rejoins notre squad mobile pour développer de nouvelles fonctionnalités sur une application React Native grand public.",
+   "missions": [
+    "Implémenter des écrans fluides en React Native et TypeScript.",
+    "Optimiser les performances et l’accessibilité mobile.",
+    "Déployer les builds bêta sur iOS et Android."
+   ],
+   "profileRequired": "Étudiant Bac+4/5 en développement logiciel avec une première expérience React ou React Native.",
+   "skills": [
+    "React Native",
+    "TypeScript",
+    "Mobile iOS/Android",
+    "Tests"
+   ],
+   "status": "pending",
+   "createdAt": "2026-12-01",
+   "updatedAt": "2026-12-01",
+   "createdByHrId": "usr-hr-3"
+  },
+  {
+   "id": "off-11",
+   "title": "Stage Community Manager",
+   "companyId": "comp-noroit",
+   "companyName": "Studio Noroît",
+   "companyVerified": true,
+   "domain": "Marketing",
+   "workMode": "Hybride",
+   "city": "Paris",
+   "duration": "4 mois",
+   "startDate": "01/03/2027",
+   "compensation": "Non précisée",
+   "about": "Animer les réseaux sociaux de l’entreprise, planifier les contenus et suivre les performances.",
+   "missions": [
+    "Gérer les publications LinkedIn et Instagram.",
+    "Suivre les statistiques de visibilité."
+   ],
+   "profileRequired": "Étudiant en communication ou marketing digital, à l’aise à l’écrit.",
+   "skills": [
+    "Réseaux sociaux",
+    "Rédaction",
+    "Canva"
+   ],
+   "status": "refused",
+   "refusalReason": "Description insuffisante",
+   "refusalDetails": "Description des missions trop vague et rémunération non précisée. Merci de détailler les livrables attendus et la gratification.",
+   "createdAt": "2026-12-02",
+   "updatedAt": "2026-12-02",
+   "createdByHrId": "usr-hr-1"
+  },
+  {
+   "id": "off-12",
+   "title": "Stage Recherche UX",
+   "companyId": "comp-noroit",
+   "companyName": "Studio Noroît",
+   "companyVerified": true,
+   "domain": "Design",
+   "workMode": "Hybride",
+   "city": "Paris",
+   "duration": "4 mois",
+   "startDate": "Avril 2027",
+   "compensation": "900 € / mois",
+   "about": "Conduire des études exploratoires et tests d’utilisabilité sur nos projets publics.",
+   "missions": [
+    "Préparer les guides d’entretien et recruter des participants.",
+    "Restituer les enseignements sous forme de personas et user journeys."
+   ],
+   "profileRequired": "Étudiant en sciences cognitives, ergonomie ou design UX.",
+   "skills": [
+    "Entretiens utilisateurs",
+    "Tests d’utilisabilité",
+    "Synthèse"
+   ],
+   "status": "draft",
+   "createdAt": "2026-11-15",
+   "updatedAt": "2026-11-15",
+   "createdByHrId": "usr-hr-1"
+  },
+  {
+   "id": "off-13",
+   "title": "Stage Design System",
+   "companyId": "comp-noroit",
+   "companyName": "Studio Noroît",
+   "companyVerified": true,
+   "domain": "Design",
+   "workMode": "Sur site",
+   "city": "Paris",
+   "duration": "6 mois",
+   "startDate": "Octobre 2026",
+   "compensation": "950 € / mois",
+   "about": "Structuration des tokens de design et composants accessibles pour nos clients grands comptes.",
+   "missions": [
+    "Auditer les interfaces existantes et unifier les composants.",
+    "Documenter les règles d’accessibilité WCAG."
+   ],
+   "profileRequired": "Master Design d’interface, maîtrise avancée des variables Figma.",
+   "skills": [
+    "Design System",
+    "Figma Tokens",
+    "Accessibilité"
+   ],
+   "status": "closed",
+   "createdAt": "2026-10-04",
+   "updatedAt": "2026-11-10",
+   "publishedAt": "2026-10-05",
+   "createdByHrId": "usr-hr-1"
+  }
+ ],
+ "modificationRequests": [
+  {
+   "id": "mod-1",
+   "offerId": "off-1",
+   "companyId": "comp-noroit",
+   "companyName": "Studio Noroît",
+   "hrUserId": "usr-hr-1",
+   "hrName": "Maëlle Durand",
+   "originalData": {
+    "title": "Stage UX/UI Designer",
+    "domain": "Design",
+    "workMode": "Hybride",
+    "city": "Paris",
+    "duration": "6 mois",
+    "startDate": "Février 2027",
+    "compensation": "950 € / mois",
+    "about": "Tu rejoindras une équipe produit qui conçoit des services numériques pour rendre la mobilité quotidienne plus simple et inclusive.",
+    "missions": [
+     "Mener des entretiens et synthétiser les besoins utilisateurs.",
+     "Créer des parcours, maquettes et prototypes interactifs dans Figma.",
+     "Tester les propositions auprès des utilisateurs et documenter les décisions."
+    ],
+    "profileRequired": "Études en design ou ergonomie, curiosité pour la recherche utilisateur et premières réalisations à présenter.",
+    "skills": [
+     "Figma et prototypage",
+     "Bases de la recherche utilisateur",
+     "Synthèse visuelle",
+     "Présentation des choix de design"
+    ]
+   },
+   "proposedData": {
+    "title": "Stage UX/UI Designer",
+    "domain": "Design",
+    "workMode": "Hybride",
+    "city": "Paris",
+    "duration": "6 mois",
+    "startDate": "Février 2027",
+    "compensation": "1 100 € / mois",
+    "about": "Tu rejoindras une équipe produit qui conçoit des services numériques pour rendre la mobilité quotidienne plus simple et inclusive, avec un accompagnement mentoré.",
+    "missions": [
+     "Mener des entretiens et synthétiser les besoins utilisateurs.",
+     "Créer des parcours, maquettes et prototypes interactifs dans Figma.",
+     "Tester les propositions auprès des utilisateurs et documenter les décisions.",
+     "Contribuer à l’évolution du Design System multi-plateforme."
+    ],
+    "profileRequired": "Études en design ou ergonomie (Master 1/2), curiosité pour la recherche utilisateur et portfolio à présenter.",
+    "skills": [
+     "Figma et prototypage",
+     "Design System",
+     "Bases de la recherche utilisateur",
+     "Accessibilité numérique"
+    ]
+   },
+   "status": "pending",
+   "submittedAt": "2026-12-03"
+  },
+  {
+   "id": "mod-2",
+   "offerId": "off-2",
+   "companyId": "comp-metrique",
+   "companyName": "Métrique",
+   "hrUserId": "usr-hr-2",
+   "hrName": "Thomas Lefèvre",
+   "originalData": {
+    "title": "Stage Data Analyst",
+    "domain": "Data",
+    "workMode": "Sur site",
+    "city": "Lyon",
+    "duration": "4 mois",
+    "startDate": "Janvier 2027",
+    "compensation": "900 € / mois",
+    "about": "Intégré au pôle analytique, tu accompagneras nos consultants sur la structuration des jeux de données et la création de tableaux de bord décisionnels.",
+    "missions": [
+     "Nettoyer et explorer des bases de données SQL et Python.",
+     "Construire des indicateurs clés de performance pour nos clients.",
+     "Concevoir des restitutions claires sous Power BI ou Looker Studio."
+    ],
+    "profileRequired": "Formation Bac+4/5 en statistiques, data science ou école d’ingénieur avec une bonne maîtrise de SQL.",
+    "skills": [
+     "SQL",
+     "Python (Pandas)",
+     "Data Visualisation",
+     "Esprit analytique"
+    ]
+   },
+   "proposedData": {
+    "title": "Stage Data Analyst",
+    "domain": "Data",
+    "workMode": "Hybride",
+    "city": "Lyon",
+    "duration": "6 mois",
+    "startDate": "Février 2027",
+    "compensation": "1 000 € / mois",
+    "about": "Intégré au pôle analytique, tu accompagneras nos consultants sur la structuration des jeux de données et la création de tableaux de bord décisionnels.",
+    "missions": [
+     "Nettoyer et explorer des bases de données SQL et Python.",
+     "Construire des indicateurs clés de performance pour nos clients.",
+     "Concevoir des restitutions claires sous Power BI ou Looker Studio."
+    ],
+    "profileRequired": "Formation Bac+4/5 en statistiques, data science ou école d’ingénieur avec une bonne maîtrise de SQL.",
+    "skills": [
+     "SQL",
+     "Python (Pandas)",
+     "Data Visualisation",
+     "Esprit analytique"
+    ]
+   },
+   "status": "pending",
+   "submittedAt": "2026-12-04"
+  }
+ ],
+ "applications": [
+  {
+   "id": "app-1",
+   "reference": "CAND-2026-0411",
+   "offerId": "off-1",
+   "offerTitleSnapshot": "Stage UX/UI Designer",
+   "companyId": "comp-noroit",
+   "companyNameSnapshot": "Studio Noroît",
+   "studentId": "usr-student-1",
+   "studentName": "Inès Simon",
+   "studentEmail": "ines.simon@example.com",
+   "studentPhone": "06 12 34 56 78",
+   "studentAddress": "12 rue des Lilas, 69003 Lyon",
+   "studentUniversity": "Université Lumière Lyon 2",
+   "studentSpecialty": "Master Design d'interaction",
+   "studentLevel": "Master 2",
+   "cvFileName": "CV_Ines_Simon.pdf",
+   "cvFileSizeLabel": "420 Ko",
+   "coverLetterFileName": "LM_Studio_Noroit.pdf",
+   "motivationMessage": "Je souhaite approfondir la recherche utilisateur et contribuer à des services de mobilité qui répondent à des besoins concrets au sein de votre équipe produit.",
+   "status": "pending",
+   "submittedAt": "2026-11-27",
+   "updatedAt": "2026-11-27"
+  },
+  {
+   "id": "app-2",
+   "reference": "CAND-2026-0394",
+   "offerId": "off-2",
+   "offerTitleSnapshot": "Stage Data Analyst",
+   "companyId": "comp-metrique",
+   "companyNameSnapshot": "Métrique",
+   "studentId": "usr-student-1",
+   "studentName": "Inès Simon",
+   "studentEmail": "ines.simon@example.com",
+   "studentPhone": "06 12 34 56 78",
+   "studentAddress": "12 rue des Lilas, 69003 Lyon",
+   "studentUniversity": "Université Lumière Lyon 2",
+   "studentSpecialty": "Master Design d'interaction",
+   "studentLevel": "Master 2",
+   "cvFileName": "CV_Ines_Simon.pdf",
+   "cvFileSizeLabel": "420 Ko",
+   "motivationMessage": "Très intéressée par la visualisation de données et la lisibilité des tableaux de bord, je serais ravie d’appuyer votre équipe analytique.",
+   "status": "in_review",
+   "submittedAt": "2026-11-23",
+   "updatedAt": "2026-11-24"
+  },
+  {
+   "id": "app-3",
+   "reference": "CAND-2026-0370",
+   "offerId": "off-4",
+   "offerTitleSnapshot": "Stage Communication digitale",
+   "companyId": "comp-elan",
+   "companyNameSnapshot": "Élan Studio",
+   "studentId": "usr-student-1",
+   "studentName": "Inès Simon",
+   "studentEmail": "ines.simon@example.com",
+   "studentPhone": "06 12 34 56 78",
+   "studentAddress": "12 rue des Lilas, 69003 Lyon",
+   "studentUniversity": "Université Lumière Lyon 2",
+   "studentSpecialty": "Master Design d'interaction",
+   "studentLevel": "Master 2",
+   "cvFileName": "CV_Ines_Simon.pdf",
+   "cvFileSizeLabel": "420 Ko",
+   "motivationMessage": "Mon parcours hybride entre design visuel et stratégie éditoriale me permet de contribuer rapidement à vos campagnes.",
+   "status": "accepted",
+   "submittedAt": "2026-11-18",
+   "updatedAt": "2026-11-22"
+  },
+  {
+   "id": "app-4",
+   "reference": "CAND-2026-0318",
+   "offerId": "off-6",
+   "offerTitleSnapshot": "Stage Chef de projet junior",
+   "companyId": "comp-agora",
+   "companyNameSnapshot": "Collectif Agora",
+   "studentId": "usr-student-1",
+   "studentName": "Inès Simon",
+   "studentEmail": "ines.simon@example.com",
+   "studentPhone": "06 12 34 56 78",
+   "studentAddress": "12 rue des Lilas, 69003 Lyon",
+   "studentUniversity": "Université Lumière Lyon 2",
+   "studentSpecialty": "Master Design d'interaction",
+   "studentLevel": "Master 2",
+   "cvFileName": "CV_Ines_Simon.pdf",
+   "cvFileSizeLabel": "420 Ko",
+   "motivationMessage": "Habituée à coordonner des projets étudiants pluridisciplinaires en méthode Agile, je souhaite m’investir dans vos projets digitaux.",
+   "status": "refused",
+   "submittedAt": "2026-11-10",
+   "updatedAt": "2026-11-16"
+  },
+  {
+   "id": "app-5",
+   "reference": "CAND-2026-0402",
+   "offerId": "off-1",
+   "offerTitleSnapshot": "Stage UX/UI Designer",
+   "companyId": "comp-noroit",
+   "companyNameSnapshot": "Studio Noroît",
+   "studentId": "usr-student-2",
+   "studentName": "Yanis Belaid",
+   "studentEmail": "yanis.belaid@example.com",
+   "studentPhone": "06 45 78 91 20",
+   "studentAddress": "45 avenue Félix Faure, 69003 Lyon",
+   "studentUniversity": "Université Claude Bernard Lyon 1",
+   "studentSpecialty": "Licence Informatique",
+   "studentLevel": "Licence 3",
+   "cvFileName": "CV_Yanis_Belaid.pdf",
+   "cvFileSizeLabel": "380 Ko",
+   "motivationMessage": "Passionné par l’ergonomie des interfaces web et l’accessibilité, je souhaite rejoindre Studio Noroît pour allier code et design.",
+   "status": "in_review",
+   "submittedAt": "2026-11-25",
+   "updatedAt": "2026-11-26"
+  },
+  {
+   "id": "app-6",
+   "reference": "CAND-2026-0385",
+   "offerId": "off-7",
+   "offerTitleSnapshot": "Stage Motion Design",
+   "companyId": "comp-noroit",
+   "companyNameSnapshot": "Studio Noroît",
+   "studentId": "usr-student-3",
+   "studentName": "Camille Roux",
+   "studentEmail": "camille.roux@example.com",
+   "studentPhone": "06 77 12 34 90",
+   "studentAddress": "8 rue Saint-Jean, 69005 Lyon",
+   "studentUniversity": "École de Design de Lyon",
+   "studentSpecialty": "Master Communication visuelle",
+   "studentLevel": "Master 1",
+   "cvFileName": "CV_Camille_Roux.pdf",
+   "cvFileSizeLabel": "510 Ko",
+   "motivationMessage": "Je conçois des animations sous After Effects et Lottie depuis 2 ans et admire la qualité visuelle des projets de Studio Noroît.",
+   "status": "accepted",
+   "submittedAt": "2026-11-21",
+   "updatedAt": "2026-11-24"
+  },
+  {
+   "id": "app-7",
+   "reference": "CAND-2026-0389",
+   "offerId": "off-1",
+   "offerTitleSnapshot": "Stage UX/UI Designer",
+   "companyId": "comp-noroit",
+   "companyNameSnapshot": "Studio Noroît",
+   "studentId": "usr-student-4",
+   "studentName": "Lou Martin",
+   "studentEmail": "lou.martin@example.com",
+   "studentPhone": "06 99 10 22 33",
+   "studentAddress": "3 place Bellecour, 69002 Lyon",
+   "studentUniversity": "IUT Lyon 1",
+   "studentSpecialty": "BUT Métiers du Multimédia",
+   "studentLevel": "Bac+3",
+   "cvFileName": "CV_Lou_Martin.pdf",
+   "cvFileSizeLabel": "340 Ko",
+   "motivationMessage": "Disponible dès février, je souhaite mettre en pratique mes compétences de prototypage Figma dans une équipe exigeante.",
+   "status": "refused",
+   "submittedAt": "2026-11-22",
+   "updatedAt": "2026-11-24"
+  }
+ ],
+ "notifications": [
+  {
+   "id": "notif-1",
+   "userId": "usr-student-1",
+   "role": "student",
+   "title": "Candidature envoyée",
+   "description": "Stage UX/UI Designer · Studio Noroît",
+   "type": "info",
+   "read": false,
+   "createdAt": "Il y a 2 h",
+   "targetPath": "/etudiant/candidatures"
+  },
+  {
+   "id": "notif-2",
+   "userId": "usr-student-1",
+   "role": "student",
+   "title": "Candidature acceptée",
+   "description": "Élan Studio a accepté ta candidature pour Stage Communication digitale.",
+   "type": "success",
+   "read": false,
+   "createdAt": "Il y a 2 j",
+   "targetPath": "/etudiant/candidatures"
+  },
+  {
+   "id": "notif-3",
+   "userId": "usr-hr-1",
+   "role": "hr",
+   "title": "Offre approuvée",
+   "description": "Stage Motion Design est désormais en ligne et visible par les étudiants.",
+   "type": "success",
+   "read": false,
+   "createdAt": "Hier",
+   "targetPath": "/rh/offres"
+  },
+  {
+   "id": "notif-4",
+   "userId": "usr-hr-1",
+   "role": "hr",
+   "title": "Offre refusée",
+   "description": "Stage Community Manager · Motif : Description insuffisante.",
+   "type": "error",
+   "read": false,
+   "createdAt": "02 déc. 2026",
+   "targetPath": "/rh/offres"
+  },
+  {
+   "id": "notif-5",
+   "userId": "usr-hr-1",
+   "role": "hr",
+   "title": "Nouvelle candidature",
+   "description": "Inès Simon a postulé à Stage UX/UI Designer.",
+   "type": "info",
+   "read": true,
+   "createdAt": "27 nov. 2026",
+   "targetPath": "/rh/candidatures"
+  },
+  {
+   "id": "notif-6",
+   "userId": "usr-admin-1",
+   "role": "admin",
+   "title": "Nouvelle demande d’inscription",
+   "description": "Sophie Garnier · Responsable RH (Vecteur RH)",
+   "type": "info",
+   "read": false,
+   "createdAt": "Il y a 1 h",
+   "targetPath": "/admin/demandes"
+  },
+  {
+   "id": "notif-7",
+   "userId": "usr-admin-1",
+   "role": "admin",
+   "title": "Demandes de modification en attente",
+   "description": "2 offres publiées ont des modifications soumises par les responsables RH.",
+   "type": "warning",
+   "read": false,
+   "createdAt": "Aujourd’hui",
+   "targetPath": "/admin/validation"
+  }
+ ],
+ "favoriteOfferIdsByStudent": {
+  "usr-student-1": [
+   "off-1",
+   "off-3"
+  ]
+ }
+}
